@@ -298,7 +298,7 @@ window.cerrarLogin=function(){document.getElementById("loginOverlay").classList.
 window.hacerLogin=function(){const u=document.getElementById("loginUser").value.trim();const p=document.getElementById("loginPass").value.trim();if(u===adminCred.user && p===adminCred.pass){isLogged=true;document.getElementById("loginOverlay").classList.remove("show");document.getElementById("adminModal").classList.add("show");cargarAdmin();}else{showElegant("Datos incorrectos 🔒","Usuario o contraseña no válidos.");}}
 </script>
 <script>
-const PASS_CLIENTES_PRIVADA = "1234";
+const PASS_CLIENTES_PRIVADA = "0831";
 // NUEVO: Sugerencias dinámicas - agarra productos de tu categoría Bebidas
 function obtenerSugerencias(){
   let sugeridos = [];
